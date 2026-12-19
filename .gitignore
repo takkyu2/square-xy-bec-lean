@@ -1,0 +1,5 @@
+/.lake/
+/.scratch/
+/scripts/__pycache__/
+/output/pdf/xy-all-density.pdf
+/output/xy_all_density.tar.gz

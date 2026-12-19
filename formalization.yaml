@@ -1,0 +1,280 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Ground-State Bose–Einstein Condensation and Optical Drude Weight at All Densities in the Square-Lattice Hard-Core Bose Gas",
+    "description": "For hard-core bosons on the two-dimensional square lattice with nearest-neighbor hopping t > 0 and zero density-density interaction (equivalently, the spin-1/2 quantum XY model in an arbitrary longitudinal magnetic field below saturation), the zero-temperature pressure is continuously differentiable on ℝ and its derivative maps (−4t, 4t) continuously and strictly increasingly onto (0, 1). All translation-invariant energy-density minimizers agree on every charge-neutral local observable, and the extreme minimizers form a single U(1) phase circle. The one-body correlation converges in every direction to a condensate density strictly greater than r/5000, where r = min(ρ, 1 − ρ) is the minority density. The uniform imaginary-frequency Kubo current response yields equal optical Drude weights in both lattice directions, satisfying 2tr/5000² < 2tρ₀²/G ≤ D_x(0) = D_y(0) ≤ 2tG ≤ 2tr, and the normalized optical Drude weight D_α(0)/(2tr) tends to 1 at both saturation edges μ ↓ −4t and μ ↑ 4t.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      "Kou Misaki"
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Ground-State Bose–Einstein Condensation and Optical Drude Weight at All Densities in the Square-Lattice Hard-Core Bose Gas",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "First public presentation of the all-density condensation, neutral uniqueness, cooling convergence, equation-of-state, U(1) phase-circle, optical Drude weight, and band-edge saturation proofs for the square-lattice hard-core Bose gas (K = 0). The proof uses an equal-time folded two-copy representation, odd-torus cubic infrared bounds, even-torus commuting bond gates, and exact rational radial quadrature split at minority density 5/16; all quadrature bounds and polynomial certificates are proved directly in Lean by exact arithmetic without external numerical inputs."
+    },
+    {
+      "title": "The XY Model Has Long-Range Order for All Spins and All Dimensions Greater than One",
+      "authors": [
+        "Tom Kennedy",
+        "Elliott H. Lieb",
+        "B. Sriram Shastry"
+      ],
+      "id": "https://doi.org/10.1103/PhysRevLett.61.2582",
+      "type": "paper",
+      "relationship": "background",
+      "note": "Half-filling (zero longitudinal field) reflection-positivity ground-state order result on hypercubic lattices. No theorem from the paper is assumed."
+    },
+    {
+      "title": "Bose-Einstein Quantum Phase Transition in an Optical Lattice Model",
+      "authors": [
+        "Michael Aizenman",
+        "Elliott H. Lieb",
+        "Robert Seiringer",
+        "Jan Philip Solovej",
+        "Jakob Yngvason"
+      ],
+      "id": "https://arxiv.org/abs/cond-mat/0403240",
+      "type": "paper",
+      "relationship": "background",
+      "note": "Context for half-filling reflection positivity in hard-core optical-lattice boson models. No theorem from the paper is assumed."
+    },
+    {
+      "title": "Superfluid density and the Drude weight of the Hubbard model",
+      "authors": [
+        "D. J. Scalapino",
+        "S. R. White",
+        "S. C. Zhang"
+      ],
+      "id": "https://doi.org/10.1103/PhysRevLett.68.2830",
+      "type": "paper",
+      "relationship": "background",
+      "note": "Context for the distinction between uniform optical and static transverse current-response limits. The present formalization proves bounds for the uniform optical limit."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/honeycomb-neel-lean",
+      "relationship": "adapts",
+      "note": "Adapts compactness helper patterns, public Challenge/Solution layout, and the local Lake interface comparison script from the honeycomb spin-1/2 antiferromagnet formalization (HexagonMath 2612.03256v1; Zenodo DOI 10.5281/zenodo.25307449)."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0. The agent designed and implemented the formal proofs, verification scripts, and technical guide.",
+        "prompting_notes": "The author supplied the physical model, target statements, analytical proof ingredients, and verification constraints (zero sorryAx, standard three axioms only, exact integer/rational certificates with no external data dependencies)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All twelve public theorems in Solution.lean and their proof dependencies. Challenge.lean is the independent statement file.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "XY.nonvacuity",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "XY.thermodynamic",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "XY.periodic",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "XY.interior",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "XY.neutral",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "XY.cooling",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "XY.equation_of_state",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "XY.phases",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "XY.bec_window",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "XY.bec_bulk",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "XY.optical_drude",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "XY.saturation",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "The hypotheses cover the pure nearest-neighbor hard-core Bose gas (zero density-density coupling K = 0) with positive hopping t > 0 and chemical potential strictly between the two saturation fields (−4t < μ < 4t). Only the uniform imaginary-frequency optical order of limits is asserted for the Drude weight. Each finite window F in bec_window is held fixed as the torus side grows. The proof uses an equal-time folded two-copy basis, finite spectral moments, exact rational integral bounds, and a multiscale dyadic pair-product trial state, and makes no assertion about nonzero density coupling, transport at positive temperature, or the static response to a boundary twist."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified locally via scripts/verify.sh --lean and via full isolated Linux replay (lake comparator --paranoid across six kernel runs: Lean default, Lean paranoid, lean4lean, nanoda, con-leche, con-ron). All twelve public theorems and proof steps were additionally cross-checked against a companion mathematical-physics manuscript across four independent automated audit rounds. No external human referee review is claimed."
+  },
+  "alignment": {
+    "targets": [
+      "XY.nonvacuity",
+      "XY.thermodynamic",
+      "XY.periodic",
+      "XY.interior",
+      "XY.neutral",
+      "XY.cooling",
+      "XY.equation_of_state",
+      "XY.phases",
+      "XY.bec_window",
+      "XY.bec_bulk",
+      "XY.optical_drude",
+      "XY.saturation"
+    ]
+  }
+}

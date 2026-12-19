@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "XY.nonvacuity",
+    "XY.thermodynamic",
+    "XY.periodic",
+    "XY.interior",
+    "XY.neutral",
+    "XY.cooling",
+    "XY.equation_of_state",
+    "XY.phases",
+    "XY.bec_window",
+    "XY.bec_bulk",
+    "XY.optical_drude",
+    "XY.saturation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
