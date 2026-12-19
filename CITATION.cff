@@ -19,3 +19,17 @@ keywords:
   - square lattice
   - optical Drude weight
   - off-diagonal long-range order
+references:
+  - type: unpublished
+    title: "Ground-State Bose–Einstein Condensation and Optical Drude Weight at All Densities in the Square-Lattice Hard-Core Bose Gas"
+    authors:
+      - family-names: Misaki
+        given-names: Kou
+        affiliation: "Sakana AI"
+        orcid: "https://orcid.org/0009-0002-7439-7066"
+    year: 2026
+    url: "https://hexagonmath.org/2612.04243v1"
+    identifiers:
+      - type: url
+        value: "https://hexagonmath.org/2612.04243v1"
+        description: "Companion HexagonMath preprint (hexagon:2612.04243v1)"

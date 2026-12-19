@@ -31,7 +31,7 @@ The [English proof guide](docs/Guide.tex) follows the Lean formalization in orde
 and the [verification record](docs/Verification.md) gives exact commands and observed
 verification results.
 
-[Zenodo (10.5281/zenodo.25408318)](https://doi.org/10.5281/zenodo.25408318) · [Challenge.lean](Challenge.lean) · [Verification](docs/Verification.md) · [Observed output](docs/verified.txt)
+[Preprint (hexagon:2612.04243v1)](https://hexagonmath.org/2612.04243v1) · [Zenodo (10.5281/zenodo.25408318)](https://doi.org/10.5281/zenodo.25408318) · [Challenge.lean](Challenge.lean) · [Verification](docs/Verification.md) · [Observed output](docs/verified.txt)
 
 ## Reading the specification
 
@@ -190,7 +190,11 @@ container permissions, exact commands and observed resource use.
 
 ## Provenance, licensing, and Palomar preflight
 
-This standalone Lean 4.36.0 repository is authored and maintained by Kou Misaki
+This standalone Lean 4.36.0 repository accompanies the HexagonMath preprint
+[`hexagon:2612.04243v1`](https://hexagonmath.org/2612.04243v1) and is
+archived on Zenodo at
+[`10.5281/zenodo.25408318`](https://doi.org/10.5281/zenodo.25408318). It is
+authored and maintained by Kou Misaki
 (Sakana AI, ORCID `0009-0002-7439-7066`) and released under the
 [Apache License 2.0](LICENSE). The formal proofs, verification scripts, and
 technical guide were developed with OpenAI Codex on Lean 4.36.0 and Mathlib
