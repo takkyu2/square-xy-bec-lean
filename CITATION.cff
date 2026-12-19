@@ -9,6 +9,13 @@ authors:
     orcid: "https://orcid.org/0009-0002-7439-7066"
 repository-code: "https://github.com/takkyu2/square-xy-bec-lean"
 doi: "10.5281/zenodo.25408318"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25408318"
+    description: "Zenodo archival snapshot (v1.0.0)"
+  - type: url
+    value: "https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000307&version=1"
+    description: "Palomar Registry entry PALOMAR-2026-12-19-000307 (v1)"
 license: Apache-2.0
 keywords:
   - Lean 4
