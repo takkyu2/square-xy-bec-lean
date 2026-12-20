@@ -33,7 +33,7 @@ The [English proof guide](docs/Guide.tex) follows the Lean formalization in orde
 and the [verification record](docs/Verification.md) gives exact commands and observed
 verification results.
 
-[Preprint (hexagon:2612.04243v1)](https://hexagonmath.org/2612.04243v1) · [Palomar (PALOMAR-2026-12-19-000307)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000307&version=1) · [Zenodo (10.5281/zenodo.25408318)](https://doi.org/10.5281/zenodo.25408318) · [Challenge.lean](Challenge.lean) · [Verification](docs/Verification.md) · [Observed output](docs/verified.txt)
+[Preprint (hexagon:2612.04243)](https://hexagonmath.org/2612.04243) · [Palomar (PALOMAR-2026-12-19-000307)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000307&version=1) · [Zenodo (10.5281/zenodo.25408318)](https://doi.org/10.5281/zenodo.25408318) · [Challenge.lean](Challenge.lean) · [Verification](docs/Verification.md) · [Observed output](docs/verified.txt)
 
 ## Reading the specification
 
@@ -193,7 +193,7 @@ container permissions, exact commands and observed resource use.
 ## Provenance, licensing, and Palomar preflight
 
 This standalone Lean 4.36.0 repository accompanies the HexagonMath preprint
-[`hexagon:2612.04243v1`](https://hexagonmath.org/2612.04243v1), is
+[`hexagon:2612.04243`](https://hexagonmath.org/2612.04243), is
 registered in the Palomar Registry as
 [`PALOMAR-2026-12-19-000307`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000307&version=1),
 and is archived on Zenodo at

@@ -35,8 +35,8 @@ references:
         affiliation: "Sakana AI"
         orcid: "https://orcid.org/0009-0002-7439-7066"
     year: 2026
-    url: "https://hexagonmath.org/2612.04243v1"
+    url: "https://hexagonmath.org/2612.04243"
     identifiers:
       - type: url
-        value: "https://hexagonmath.org/2612.04243v1"
-        description: "Companion HexagonMath preprint (hexagon:2612.04243v1)"
+        value: "https://hexagonmath.org/2612.04243"
+        description: "Companion HexagonMath preprint (hexagon:2612.04243)"
